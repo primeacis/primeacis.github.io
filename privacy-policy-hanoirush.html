@@ -22,7 +22,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="meta">App: <strong>Hanoi Rush</strong> &nbsp;|&nbsp; Developer: <strong>Primeacis</strong> &nbsp;|&nbsp; Last updated: <strong>September 28, 2026</strong></p>
+<p class="meta">App: <strong>Hanoi Rush</strong> &nbsp;|&nbsp; Developer: <strong>Primeacis</strong> &nbsp;|&nbsp; Last updated: <strong>December 18, 2026</strong></p>
 
 <p>Hanoi Rush is a free puzzle game based on the classic Tower of Hanoi. This policy explains what data the app handles and how.</p>
 
@@ -33,7 +33,9 @@
 <p>The app saves a small number of preferences locally on your device using Android SharedPreferences. These values never leave your device:</p>
 <ul>
   <li>Your best move count for each disk count (3–9 disks)</li>
+  <li>Your best time for each disk count</li>
   <li>Your chosen visual theme</li>
+  <li>Your vibration on/off preference</li>
 </ul>
 <p>This data is stored only on your device and is deleted when you uninstall the app.</p>
 
@@ -41,16 +43,16 @@
 <p>When you use the multiplayer mode, the app connects to <strong>Google Firebase Realtime Database</strong> to create and join game rooms. The following temporary data is written to Firebase:</p>
 <ul>
   <li>A randomly generated anonymous user ID (not linked to your identity)</li>
-  <li>Room code, disk count, and move count during an active game session</li>
+  <li>Room code, disk count, room status and creation time, and each player's move count and whether they have solved the puzzle</li>
 </ul>
-<p>This data is used solely to synchronise the game between two players in real time. Room data is not associated with any personal information and may be automatically cleaned up after the session ends. Firebase is operated by Google; see <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> for details.</p>
+<p>This data is used solely to synchronise the game between two players in real time. Room data contains no name or contact details. It is not currently deleted automatically; to ask us to delete it, email us with the room code and the approximate date you played. Firebase is operated by Google; see <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> for details.</p>
 
 <h2 id="advertising">Advertising</h2>
-<p>Hanoi Rush shows interstitial ads at the end of a solo game, served by <strong>Unity Ads</strong>. The app also includes the <strong>Google AdMob</strong> SDK. These providers may collect data such as your advertising ID, approximate location, device and other identifiers, app activity, and app diagnostics, in order to show and measure ads. This data is collected and processed by the ad providers, not by Hanoi Rush itself.</p>
+<p>Hanoi Rush shows a banner ad at the bottom of the screen where there is room, and interstitial ads at the end of a solo game, both served by <strong>Unity Ads</strong>. The app also includes the <strong>Google AdMob</strong> SDK. These providers may collect data such as your advertising ID, approximate location, device and other identifiers, app activity, and app diagnostics, in order to show and measure ads. This data is collected and processed by the ad providers, not by Hanoi Rush itself.</p>
 <p>For details, see <a href="https://unity.com/legal/privacy-policy">Unity's Privacy Policy</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 
 <h2>Internet &amp; Network Access</h2>
-<p>The app uses the internet only for the multiplayer feature (Firebase). No personal data is transmitted by Hanoi Rush itself.</p>
+<p>The app uses the internet for the multiplayer feature (Firebase) and to load ads. See the sections above for what is sent.</p>
 
 <h2>Children</h2>
 <p>Hanoi Rush is suitable for all ages. The app itself does not knowingly collect personal data from children under 13; note that the advertising services described above may not be appropriate for a child-directed audience, and the target audience declared in the app's store listing takes precedence over this general statement.</p>
